@@ -1,0 +1,139 @@
+{
+  "sha256_particiones": "bd417638de2c494f19432d8b06f2cb871e0a95929d3f1de3fe35cfd92c732c14",
+  "sistema_coordenadas": "mitad de resoluci\u00f3n original",
+  "criterio": "Puntos visualmente compactos alejados al menos 28 p\u00edxeles de anotaciones en la cuadr\u00edcula reducida; se supervisa el disco central.",
+  "anclas": [
+    {
+      "id": 2,
+      "archivo": "8b93644f-6a55a585-2551-49dd-be42-a9371d0c40ea_A1_02_05_Best.png",
+      "x": 43,
+      "y": 360
+    },
+    {
+      "id": 3,
+      "archivo": "ff6e4e7c-42d5b90b-a80c-4524-b17f-99018fff2a56_A1_04_04_Best.png",
+      "x": 447,
+      "y": 243
+    },
+    {
+      "id": 5,
+      "archivo": "74a42c16-9343f5d0-0b78-4d0d-9ec8-1fedd3645ef4_A1_01_04_Best.png",
+      "x": 925,
+      "y": 490
+    },
+    {
+      "id": 6,
+      "archivo": "140c6a4e-d64a7ec0-a77e-4eaa-8c1d-e4c6e7afdcf4_A1_04_04_Best.png",
+      "x": 862,
+      "y": 854
+    },
+    {
+      "id": 7,
+      "archivo": "9cda3757-ca6c3fb1-be85-468c-9b60-7d9e94829e57_A1_03_05_Best.png",
+      "x": 454,
+      "y": 51
+    },
+    {
+      "id": 9,
+      "archivo": "e90cba72-517e7812-564f-487a-9338-613f21c56c3a_A2_02_04_Best.png",
+      "x": 118,
+      "y": 138
+    },
+    {
+      "id": 10,
+      "archivo": "b6e035d5-7ddb4822-a089-40ee-9afb-a8b0117d3d32_A2_02_05_Best.png",
+      "x": 1014,
+      "y": 650
+    },
+    {
+      "id": 13,
+      "archivo": "80cc9caa-517e7812-564f-487a-9338-613f21c56c3a_A2_04_05_Best.png",
+      "x": 899,
+      "y": 626
+    },
+    {
+      "id": 19,
+      "archivo": "a7e7b263-4b2b8615-75d4-4b2e-bccd-5731cc9b8ffc_A3_03_05_Best.png",
+      "x": 976,
+      "y": 421
+    },
+    {
+      "id": 20,
+      "archivo": "7f2ab6b4-b1db384e-b79a-4fa0-a47d-aa0aebe3a2bd_A3_05_04_Best.png",
+      "x": 984,
+      "y": 532
+    },
+    {
+      "id": 21,
+      "archivo": "9612fb0e-42d5b90b-a80c-4524-b17f-99018fff2a56_A3_04_04_Best.png",
+      "x": 664,
+      "y": 900
+    },
+    {
+      "id": 25,
+      "archivo": "cd38f307-4bbba11f-35de-40fd-b133-6da58bccb122_B2_03_06_Best.png",
+      "x": 552,
+      "y": 564
+    },
+    {
+      "id": 27,
+      "archivo": "793786ab-4bbba11f-35de-40fd-b133-6da58bccb122_B2_02_05_Best.png",
+      "x": 187,
+      "y": 656
+    },
+    {
+      "id": 29,
+      "archivo": "a82fb0ac-42d5b90b-a80c-4524-b17f-99018fff2a56_B2_02_06_Best.png",
+      "x": 541,
+      "y": 909
+    },
+    {
+      "id": 31,
+      "archivo": "82f6bc55-ca6c3fb1-be85-468c-9b60-7d9e94829e57_B2_02_05_Best.png",
+      "x": 54,
+      "y": 822
+    },
+    {
+      "id": 32,
+      "archivo": "6170a1b7-daf8b91e-da39-4130-ac30-d158a92666fd_B2_04_05_Best.png",
+      "x": 123,
+      "y": 193
+    },
+    {
+      "id": 34,
+      "archivo": "b0c70719-9e75d0f9-bb79-4db6-8f0a-a01cdb15d2d0_B3_03_06_Best.png",
+      "x": 779,
+      "y": 429
+    },
+    {
+      "id": 35,
+      "archivo": "a233d521-4bbba11f-35de-40fd-b133-6da58bccb122_B3_03_03_Best.png",
+      "x": 114,
+      "y": 398
+    },
+    {
+      "id": 37,
+      "archivo": "af2c443c-4bbba11f-35de-40fd-b133-6da58bccb122_B3_03_04_Best.png",
+      "x": 472,
+      "y": 879
+    },
+    {
+      "id": 38,
+      "archivo": "b5b86801-fc183976-b90b-42f5-b0f5-3142ad00fae7_B3_03_05_Best.png",
+      "x": 49,
+      "y": 881
+    },
+    {
+      "id": 39,
+      "archivo": "c2e04b0f-9e75d0f9-bb79-4db6-8f0a-a01cdb15d2d0_B3_02_05_Best.png",
+      "x": 608,
+      "y": 285
+    },
+    {
+      "id": 40,
+      "archivo": "11a48a93-4bbba11f-35de-40fd-b133-6da58bccb122_B3_02_05_Best.png",
+      "x": 795,
+      "y": 126
+    }
+  ]
+}

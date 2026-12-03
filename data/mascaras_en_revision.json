@@ -1,0 +1,10 @@
+{
+  "placa": "Plate 1",
+  "archivos": [
+    "07722ad5-42d5b90b-a80c-4524-b17f-99018fff2a56_A3_03_04_Best.png",
+    "31b7e487-42d5b90b-a80c-4524-b17f-99018fff2a56_A3_02_03_Best.png",
+    "857fb71d-1cb78525-a7e5-4436-8262-f33beb93d74d_B1_02_06_Best.png"
+  ],
+  "criterio": "Revisión visual de la imagen y la máscara: rectángulo individual que incluye una gran región de fondo.",
+  "uso": "Se excluyen de la comparación depurada. Las máscaras originales se conservan."
+}

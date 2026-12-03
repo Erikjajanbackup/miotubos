@@ -1,0 +1,3 @@
+# Preserve the exact bytes used by the dataset manifests' SHA-256 checks.
+/data/*.csv -text
+/data/*.json -text
